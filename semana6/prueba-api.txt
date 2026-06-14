@@ -1,0 +1,4 @@
+
+POST http://localhost:3000/registro
+
+Al enviar una solicitud POST a través de Insomnia, se obtiene una respuesta que permite deducir que la API recibió correctamente la información enviada en formato JSON. En este caso, los datos enviados corresponden al nombre y al mensaje que se deseaba registrar. La respuesta del servidor confirma que los datos fueron procesados y recibidos de manera exitosa.

@@ -1,0 +1,5 @@
+POST http://localhost:3000/incidencia
+
+Al enviar una solicitud POST a esta ruta, la API recibe dos datos en formato JSON: el tipo de incidencia y su descripción. Posteriormente, el servidor responde con un mensaje de confirmación indicando que la incidencia fue registrada, además de devolver los datos recibidos.
+
+Esta ruta podría utilizarse en una aplicación comunitaria para reportar problemas o situaciones que requieran atención, como daños en vías, fallas en el alumbrado público, problemas de seguridad o cualquier otra incidencia que afecte a la comunidad.
